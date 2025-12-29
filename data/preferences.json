@@ -1,0 +1,7 @@
+{
+  "voice_enabled": true,
+  "ui_enabled": false,
+  "confirmations": "high",
+  "learning_enabled": true
+}
+

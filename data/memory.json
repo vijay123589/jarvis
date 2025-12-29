@@ -1,0 +1,25 @@
+{
+  "preferences": {},
+  "commands": [
+    {
+      "timestamp": "2025-12-29T23:31:52.778197",
+      "command": "I'll keep the fire.  I'll keep the fire.",
+      "intent": {
+        "action": null,
+        "target": "Snipping Tool"
+      },
+      "plan_goal": "Open Snipping Tool",
+      "result": {
+        "success": false,
+        "actions_executed": 0,
+        "actions_failed": 1,
+        "message": "Executed 0 actions, 1 failed",
+        "errors": [
+          "Action 1 failed: open_app"
+        ]
+      }
+    }
+  ],
+  "patterns": [],
+  "facts": []
+}
